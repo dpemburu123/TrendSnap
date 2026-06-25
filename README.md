@@ -1,0 +1,2 @@
+# TrendSnap
+Radar untuk indodax
